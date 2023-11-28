@@ -40,7 +40,7 @@ You need an internet connection, and a web browser on your system to create a re
 
 ## Result
 
-After following the last step, a repository is created. You go to **Settings** and start interacting with your repository. You can change the name and add collaborators from settings. 
+After following the last step, a repository is created. You can go to **Settings** and start interacting with your repository. You can change the name and add collaborators from settings. 
 You can also explore Wiki editor, which is commonly used to share documentation of a project.
 
 
