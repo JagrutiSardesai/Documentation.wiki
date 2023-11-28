@@ -10,7 +10,7 @@ GitHub, A code hosting platform is used for version control and collaboration. I
 
 ## Task
 
-Create a new repository and explore the wiki
+Create a new repository 
 
 ## Prerequisite 
 
@@ -22,9 +22,9 @@ You need an internet connection, and a web browser on your system to create a re
 
 1. Click on a search result with the link: https://guthub.com
 
-1. Create an account on GitHub. Once done, you see the interface showing different features
+1. Create an account on GitHub. Once done, you will see the interface showing different features
 
-1. Click on a green button on the left side of the screen that says "**Create repository**". You see a new interface to create a new repository
+1. Click on a green button on the left side of the screen that says "**Create repository**"
 
 1. Enter a name for the repository in **Repository name***
 
@@ -36,7 +36,7 @@ You need an internet connection, and a web browser on your system to create a re
 
 1. You can also add .gitignore file, which helps you keep certain files untracked, then select a license depending on the type of your repository
 
-1. Click on **Create repository**
+1. Click on "**Create repository**"
 
 ## Result
 
