@@ -23,16 +23,14 @@ You need an internet connection, and a web browser on your system to create a re
 1. Click on a search result with the link: https://guthub.com
 
 1. Create an account on GitHub. 
-
-
-
+![git 3.jpg](https://github.com/JagrutiSardesai/Documentation/blob/5273ea104d7d08f08377f6fe1f7c4b22539a0ff9/git%203.jpg)
 
 1. Click on a green button on the left side of the screen that says "**Create repository**"
-
-
-
+![git. jpg](https://github.com/JagrutiSardesai/Documentation/blob/5273ea104d7d08f08377f6fe1f7c4b22539a0ff9/git.jpg)
 
 1. Enter a name for the repository in **Repository name***
+
+![git2.jpg](https://github.com/JagrutiSardesai/Documentation/blob/5273ea104d7d08f08377f6fe1f7c4b22539a0ff9/git2.jpg)
 
 1. Add a description explaining the purpose of the repository. (This action is optional)
 
