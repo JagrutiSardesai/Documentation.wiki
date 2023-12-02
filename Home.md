@@ -24,12 +24,12 @@ You need an internet connection, and a web browser on your system to create a re
 
 1. Create an account on GitHub. 
 
-![git 3](https://github.com/JagrutiSardesai/Documentation/assets/152188493/7c9e0514-d4a1-4871-8d05-04d176c1fd9d)
+
 
 
 1. Click on a green button on the left side of the screen that says "**Create repository**"
 
-![git2](https://github.com/JagrutiSardesai/Documentation/assets/152188493/057f1261-d1ef-4b96-b0aa-769af32fdae0)
+
 
 
 1. Enter a name for the repository in **Repository name***
