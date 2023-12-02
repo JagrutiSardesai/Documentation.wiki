@@ -22,9 +22,15 @@ You need an internet connection, and a web browser on your system to create a re
 
 1. Click on a search result with the link: https://guthub.com
 
-1. Create an account on GitHub. Once done, you will see the interface showing different features
+1. Create an account on GitHub. 
+
+![git 3](https://github.com/JagrutiSardesai/Documentation/assets/152188493/7c9e0514-d4a1-4871-8d05-04d176c1fd9d)
+
 
 1. Click on a green button on the left side of the screen that says "**Create repository**"
+
+![git2](https://github.com/JagrutiSardesai/Documentation/assets/152188493/057f1261-d1ef-4b96-b0aa-769af32fdae0)
+
 
 1. Enter a name for the repository in **Repository name***
 
@@ -32,9 +38,9 @@ You need an internet connection, and a web browser on your system to create a re
 
 1. Select between **Public** and **Private** option 
 
-1. Select the option to initialize the repository. Select **Add a README file**, which is a longer description of your repository
+1. Select the option to initialize the repository. Select **Add a README file**
 
-1. You can also add .gitignore file, which helps you keep certain files untracked, then select a license depending on the type of your repository
+1. You can also add .gitignore file
 
 1. Click on "**Create repository**"
 
