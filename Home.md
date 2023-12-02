@@ -1,3 +1,14 @@
+# Table of Content 
+
+1. [Overview](#detailed-overview)
+
+1. [Task](#prerequisite)
+
+1. [Requirements](#prerequisite)
+
+1. [Steps](#steps)
+
+
 # How to Create a New Repository in GitHub
 
 ## Summary
