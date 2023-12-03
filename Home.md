@@ -43,7 +43,7 @@ You need an internet connection, and a web browser on your system to create a re
 
 ![git2.jpg](https://github.com/JagrutiSardesai/Documentation/blob/5273ea104d7d08f08377f6fe1f7c4b22539a0ff9/git2.jpg)
 
-1. Add a description explaining the purpose of the repository. (This action is optional)
+6. Add a description explaining the purpose of the repository. (This action is optional)
 
 1. Select between **Public** and **Private** option 
 
@@ -57,6 +57,10 @@ You need an internet connection, and a web browser on your system to create a re
 
 After following the last step, a repository is created. You can go to **Settings** and start interacting with your repository. You can change the name and add collaborators from settings. 
 You can also explore Wiki editor, which is commonly used to share documentation of a project.
+
+### Here's a video of the process for reference
+
+
 
 
 
