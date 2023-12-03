@@ -60,8 +60,4 @@ You can also explore Wiki editor, which is commonly used to share documentation 
 
 ### Here's a video of the process for reference
 
-[![How to Create a New Repository in GitHubt]([Image Link](https://pixabay.com/vectors/github-github-logo-github-icon-6980894/))]([Video Link](https://youtu.be/LcuzlEv8qRI?si=iched7ZTNNacon_D)https://youtu.be/LcuzlEv8qRI?si=iched7ZTNNacon_D)
-
-
-
-[![How to Create a New Repository in GitHubt](https://pixabay.com/vectors/github-github-logo-github-icon-6980894/)](https://youtube.com/watch?v=LcuzlEv8qRI)
+[![How to Create a New Repository in GitHubt](https://github.com/JagrutiSardesai/Documentation/blob/d992895a9579699724fc5ec2635fbf7ae05d2431/Thumbnail.jpg)](https://youtube.com/watch?v=LcuzlEv8qRI)
