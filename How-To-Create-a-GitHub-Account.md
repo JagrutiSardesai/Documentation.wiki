@@ -1,5 +1,24 @@
 # How To Create a GitHub Account
 
+> _This is an example of software documentation and help content on GitHub Wiki for Jagruti's technical writing portfolio. Jagruti is not affiliated with GitHub in any way. This is for example purposes only. Content in this guide may be incorrect or outdated as of December 2023._
+
+## Table Of Content
+
+1. [Overview](#Detailed-Overview)
+
+1. [Task](#Create-a-GitHub-Account)
+
+1. [Requirements](#Prerequisites)
+
+1. [Steps](#Steps)
+
+1. [Results](#Result)
+
+1. [Reference](#Reference)
+ 
+   - [How to Create a GitHub Repository](#How-to-Create-a-Repository)
+
+
 ### Summary
 
 This section explains the concept of GitHub.
@@ -51,3 +70,4 @@ You can now explore various features of GitHub.
 
 [How to Create a Repository](https://github.com/JagrutiSardesai/Documentation/wiki#simple-guide-to-creating-a-github-repository)
 
+> _This is an example of software documentation and help content on GitHub Wiki for Jagruti's technical writing portfolio. Jagruti is not affiliated with GitHub in any way. This is for example purposes only. Content in this guide may be incorrect or outdated as of December 2023._
