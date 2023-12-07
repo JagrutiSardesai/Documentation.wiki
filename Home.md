@@ -91,6 +91,6 @@ You can also explore the Wiki editor, which is commonly used to share documentat
 
 [![How to Create a New Repository in GitHubt](https://github.com/JagrutiSardesai/Documentation/blob/d992895a9579699724fc5ec2635fbf7ae05d2431/Thumbnail.jpg)](https://youtube.com/watch?v=LcuzlEv8qRI)
 
-### How To Create a GitHub Account?
+### [How To Create a GitHub Account?](https://github.com/JagrutiSardesai/Documentation/wiki/How-To-Create-a-GitHub-Account)
 
 > _This is an example of software documentation and help content on GitHub Wiki for Jagruti's technical writing portfolio. Jagruti is not affiliated with GitHub in any way. This is for example purposes only. Content in this guide may be incorrect or outdated as of December 2023._
