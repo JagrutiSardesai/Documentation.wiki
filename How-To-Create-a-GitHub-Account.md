@@ -21,9 +21,33 @@ This section explains the specific steps of creating a GitHub account.
 
 ### Steps
 
-1. Go to https://guthub.com/ and select Sign up.
+1. Go to https://guthub.com/ and select **Sign up**.
 
-![]()
+![SignUp Page](https://github.com/JagrutiSardesai/Documentation/blob/3cb9b6454ce10ef028e3122363af5a1ac6327f91/git%203.jpg)
 
+2. Enter your email address, create a password, and choose a username.
 
+![Credentials](https://github.com/JagrutiSardesai/Documentation/blob/ab6791ac6a3d018a8844dd093749d7eb3ce861a0/Email_PW_UN.jpg)
+
+3. Select whether you want to receive any updates or announcements from GitHub via mail.
+
+![Updates](https://github.com/JagrutiSardesai/Documentation/blob/ab6791ac6a3d018a8844dd093749d7eb3ce861a0/Verify.jpg)
+
+4. Hit Continue.
+
+5. Verify your account as prompted, then select **Create account**.
+
+![Verify](https://github.com/JagrutiSardesai/Documentation/blob/99316179aa3a866846b7d924594f0cf746997d30/Verify_.jpg)
+
+### Result
+
+You have a GitHub account. 
+
+![Account](https://github.com/JagrutiSardesai/Documentation/blob/99316179aa3a866846b7d924594f0cf746997d30/Account.jpg)
+
+You can now explore various features of GitHub. 
+
+## Reference
+
+[How to Create a Repository](https://github.com/JagrutiSardesai/Documentation/wiki#simple-guide-to-creating-a-github-repository)
 
