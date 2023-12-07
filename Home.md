@@ -1,8 +1,12 @@
+# Simple Guide to Creating a GitHub Repository
+
+> _This is an example of software documentation and help content on GitHub Wiki for Jagruti's technical writing portfolio. Jagruti is not affiliated with GitHub in any way. This is for example purposes only. Content in this guide may be incorrect or outdated as of December 2023._
+
 # Table of Content 
 
 1. [Overview](#detailed-overview)
 
-1. [Task](#prerequisite)
+1. [Task](#create-a-new-github-repository)
 
 1. [Requirements](#prerequisite)
 
@@ -10,60 +14,83 @@
 
 1. [Result](#result)
 
-1. [Video](#heres-a-video-of-the-process-for-reference)
+1. [Reference](#reference)
+
+   - [Process Video for Reference](#a-video-of-the-process)
+   - [How To Create a GitHub Account](#How-To-Create-a-GitHub-Account?)
 
 
-# How to Create a New Repository in GitHub
+# GitHub and its Repositories
 
-## Summary
+### Summary
 
-In this section, you learn to create a new repository in GitHub. It can be public or private. You also explore the GitHub Wiki.
+In this section, you learn about GitHub and its repositories. This section talks about what is a repository and its functions. 
 
-## Detailed Overview
+### Detailed Overview
 
-GitHub, A code hosting platform is used for version control and collaboration. It allows users to work on projects with other people from anywhere. This section discusses the most basic element of GitHub, **Repository**. It's a place where users can store their files, codes, and the revision history of each file. GitHub repositories are widely used across various companies to facilitate project management and collaboration. 
+GitHub, a code hosting platform is used for version control and collaboration. It allows users to work on projects with other people from anywhere. 
 
-## Task
+This section discusses the most basic element of GitHub, **Repository**. It's a place where users can store their files, codes, and the revision history of each file. These repositories are used across many organizations and companies to facilitate project management and collaboration. You can create multiple repositories and use them to store a variety of projects. You can use it to collaborate with other people and keep track of your work. 
 
-Create a new repository 
 
-## Prerequisite 
 
-You need an internet connection, and a web browser on your system to create a repository on GitHub. You need to create an account on GitHub or be logged in if you already have one. 
 
-## Steps 
+## Create a New GitHub Repository 
 
-1. Open your web browser and search for github on a search engine
+### Summary
 
-1. Click on a search result with the link: https://guthub.com
+This section explains specific steps for creating a GitHub repository.
 
-1. Create an account on GitHub. 
+### Prerequisite 
+
+- Internet connection 
+ 
+- Web Browser 
+
+- A GitHub Account
+
+**A few key repository components to know:**
+
+_**README files**_: These are text files containing information about your code, software, or project. When creating a repository, GitHub offers a default README file containing the name of the repository and some instructions. These files exist in md (Markdown documentation) format.
+
+_**.gitignore files**_: These files ensure untracked files remain untracked. It allows you to share the ignore rules with other users who wish to clone the repository.
+
+_**License**_: These are essential to make your repository truly open-source for others to freely use it or to make changes. It allows you to control who can use your repository.
+
+
+### Steps 
+
+1. Log into your GitHub account 
 
 ![git 3.jpg](https://github.com/JagrutiSardesai/Documentation/blob/5273ea104d7d08f08377f6fe1f7c4b22539a0ff9/git%203.jpg)
 
-4. Click on a green button on the left side of the screen that says "**Create repository**"
+2. Click on a green button on the left side of the screen that says "**Create repository**"
 
 ![git. jpg](https://github.com/JagrutiSardesai/Documentation/blob/5273ea104d7d08f08377f6fe1f7c4b22539a0ff9/git.jpg)
 
-5. Enter a name for the repository in **Repository name***
+3. Enter a name for the repository in **Repository name***
 
 ![git2.jpg](https://github.com/JagrutiSardesai/Documentation/blob/5273ea104d7d08f08377f6fe1f7c4b22539a0ff9/git2.jpg)
 
-6. Add a description explaining the purpose of the repository. (This action is optional)
+4. Add a description explaining the purpose of the repository. (This action is optional)
 
-1. Select between **Public** and **Private** option 
+5. Select between **Public** and **Private** option. Select **Add a README file**, add .gitignore file (If required)
 
-1. Select the option to initialize the repository. Select **Add a README file**
+6. Click on "**Create repository**"
 
-1. You can also add .gitignore file
 
-1. Click on "**Create repository**"
-
-## Result
+### Result
 
 After following the last step, a repository is created. You can go to **Settings** and start interacting with your repository. You can change the name and add collaborators from settings. 
-You can also explore Wiki editor, which is commonly used to share documentation of a project.
+You can also explore the Wiki editor, which is commonly used to share documentation of a project.
 
-### Here's a video of the process for reference
+
+## Reference
+
+### A video of the process
 
 [![How to Create a New Repository in GitHubt](https://github.com/JagrutiSardesai/Documentation/blob/d992895a9579699724fc5ec2635fbf7ae05d2431/Thumbnail.jpg)](https://youtube.com/watch?v=LcuzlEv8qRI)
+
+### How To Create a GitHub Account?
+
+> _This is an example of software documentation and help content on GitHub Wiki for Jagruti's technical writing portfolio. Jagruti is not affiliated with GitHub in any way. This is for example purposes only. Content in this guide may be incorrect or outdated as of December 2023._
