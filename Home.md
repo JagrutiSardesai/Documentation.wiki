@@ -62,15 +62,15 @@ _**License**_: These are essential to make your repository truly open-source for
 
 1. Log into your GitHub account 
 
-![git 3.jpg](https://github.com/JagrutiSardesai/Documentation/blob/5273ea104d7d08f08377f6fe1f7c4b22539a0ff9/git%203.jpg)
+![image.jpg](https://github.com/JagrutiSardesai/Documentation/blob/5273ea104d7d08f08377f6fe1f7c4b22539a0ff9/git%203.jpg)
 
 2. Click on a green button on the left side of the screen that says "**Create repository**"
 
-![git. jpg](https://github.com/JagrutiSardesai/Documentation/blob/5273ea104d7d08f08377f6fe1f7c4b22539a0ff9/git.jpg)
+![image. jpg](https://github.com/JagrutiSardesai/Documentation/blob/5273ea104d7d08f08377f6fe1f7c4b22539a0ff9/git.jpg)
 
 3. Enter a name for the repository in **Repository name***
 
-![git2.jpg](https://github.com/JagrutiSardesai/Documentation/blob/5273ea104d7d08f08377f6fe1f7c4b22539a0ff9/git2.jpg)
+![image.jpg](https://github.com/JagrutiSardesai/Documentation/blob/5273ea104d7d08f08377f6fe1f7c4b22539a0ff9/git2.jpg)
 
 4. Add a description explaining the purpose of the repository. (This action is optional)
 
